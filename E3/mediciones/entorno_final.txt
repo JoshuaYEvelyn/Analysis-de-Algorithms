@@ -1,0 +1,6 @@
+Python 3.13.5
+Linux-6.18.57-x86_64-with-glibc2.41
+CPU: x86_64
+Semilla: 2026
+Repeticiones: 7
+Dispersión: máximo - mínimo. Tiempo ns por operación; memoria pico incremental de tracemalloc en bytes.

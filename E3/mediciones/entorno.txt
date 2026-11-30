@@ -1,0 +1,2 @@
+3.13.5 Linux-6.18.57-x86_64-with-glibc2.41 semilla 2026
+Igualdad con lineal verificada en ambas escalas; resultados.csv guardado.

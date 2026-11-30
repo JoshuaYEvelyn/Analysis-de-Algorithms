@@ -1,0 +1,20 @@
+"""Adaptador con las firmas de la Parte B."""
+from main import Buscador
+
+motor = Buscador()
+
+
+def cargar(ruta):
+    motor.reiniciar_corpus(ruta)
+
+
+def buscar(termino, modo):
+    return motor.buscar(termino, modo)
+
+
+def ranking(k):
+    return motor.ranking_counting(k)
+
+
+def sugerir(termino, max_dist=2):
+    return motor.sugerir(termino, max_dist)
